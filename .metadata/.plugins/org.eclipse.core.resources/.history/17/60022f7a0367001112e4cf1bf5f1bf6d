@@ -1,0 +1,39 @@
+package com.example.demo.component;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class employee {
+	long empid;
+	String ename;
+	String design;
+	public employee() {
+		
+	}
+	public employee(long empid, String ename, String design) {
+		super();
+		this.empid = empid;
+		this.ename = ename;
+		this.design = design;
+	}
+	public long getEmpid() {
+		return empid;
+	}
+	public void setEmpid(long empid) {
+		this.empid = empid;
+	}
+	public String getEname() {
+		return ename;
+	}
+	public void setEname(String ename) {
+		this.ename = ename;
+	}
+	public String getDesign() {
+		return design;
+	}
+	public void setDesign(String design) {
+		this.design = design;
+	}
+	
+
+}

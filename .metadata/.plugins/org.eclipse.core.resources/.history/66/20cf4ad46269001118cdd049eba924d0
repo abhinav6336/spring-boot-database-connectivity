@@ -1,0 +1,19 @@
+package com.example.demo.Service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.example.demo.Entity.student;
+import com.example.demo.Repository.studentRepository;
+
+@Service
+public class studentService {
+	final studentRepository sturepo;
+	
+	studentService(studentRepository sturepo) {
+		this.sturepo = sturepo;
+	}
+	public Iterable<student> showall() {
+		return sturepo.findAll();
+	}
+}

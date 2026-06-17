@@ -1,0 +1,39 @@
+package com.example.demo.Controller;
+import java.util.List;
+import java.awt.List;
+
+import org.springframework.stereotype.Controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.ResponseBody;
+
+import com.example.demo.component.employee;
+import com.example.demo.component.student;
+@Controller
+@ResponseBody
+public class AppController {
+	
+	@GetMapping("/intro")
+	public String intro() {
+		String message = "this is just a test ";
+		return message;
+	}
+	@GetMapping("/greet")
+	public String greet(@RequestParam String name) {
+		return "hello "+name;
+		}
+	@GetMapping("/stuinfo")
+	public student stuinfo() {
+		return new student(101,120000,"abhinav prakash","Btech");
+	}
+	@GetMapping("/empinfo")
+	public employee empinfo() {
+		return new employee(100,"Abhinav","senior",40000);
+	}
+	@GetMapping("multirec")
+	public List<student> multirec(){
+		List<student> records = new ArrayList<>();
+	}
+	}
+
