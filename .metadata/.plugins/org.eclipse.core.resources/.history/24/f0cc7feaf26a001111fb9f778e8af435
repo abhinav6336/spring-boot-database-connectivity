@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ADD</title>
+    <link rel="stylesheet" href="delete.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Adding Two Number</h1>
+
+        <form action="/addmethod" method="get">
+            <label for="first">Enter the first number : </label>
+            <input type="text" id="first" name="first">
+			<br>
+            <label for="second">Enter the second number : </label>
+            <input type="text" id="second" name="second">
+			<br>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</body>
+</html>

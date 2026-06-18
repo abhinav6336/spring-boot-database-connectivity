@@ -1,0 +1,22 @@
+package com.example.demo.Controller;
+
+import com.example.demo.SummerTraining20263Application;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import ch.qos.logback.core.model.Model;
+
+@Controller
+public class AppController {
+	@GetMapping("/home")
+	public String home(Model model) {
+		model.addAttribute("Name","ABHINAV PRKASH");
+		model.addAttribute("Address","Naini");
+		model.addAttribute("Qualification","md");
+		return "home";
+	}
+	@GetMapping("/register")
+	public String register() {
+		return "register";
+	}
+}

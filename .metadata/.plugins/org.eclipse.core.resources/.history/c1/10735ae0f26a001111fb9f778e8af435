@@ -1,0 +1,7 @@
+<html xmlnd:th="http://www.thymeleaf.org">
+	<hrhrbody>
+		<center><h1>Result</h1></center>
+		<hr/>
+			Result : <span th:text="*{result}"></span><br/> 
+	</body>
+</html>

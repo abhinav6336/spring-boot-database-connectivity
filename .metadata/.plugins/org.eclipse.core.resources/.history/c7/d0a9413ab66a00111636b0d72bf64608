@@ -1,0 +1,13 @@
+<html xmlns:th="http://www.thymeleaf.org">
+	<head> <title> Student ERP</title> 
+	<link rel="stylesheet" type="text/css" href="styles.css">
+	</head>
+	<body>
+		<div class="header">
+	<h1 align="center"><u> United Insitute of Technology </u></h1>
+	</div>
+	<div class="form">
+		<p align="left"> Name : </p>
+	</div>
+	</body>
+</html>

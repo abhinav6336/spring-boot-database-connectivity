@@ -41,10 +41,10 @@ public class Controller {
 		}
 		return res;
 	}
-	@DeleteMapping("/deletebyrollno")
-	public void deleteById(@RequestParam int id) {
-		stusrev.deleteRecord(id);
-		stusrev.showall();
+	@GetMapping("/deletebyrollno")
+	public Iterable<student> deleteById(@RequestParam int rollno) {
+		stusrev.deleteRecord(rollno);
+		return stusrev.showall();
 	}
 	@GetMapping("/showemployees")
 	public Iterable<employees> showemployees(){
@@ -74,4 +74,4 @@ public class Controller {
 	public String test() {
 		return "working!!!";
 	}
-}
+	}

@@ -1,0 +1,8 @@
+<html xmlns:th="http://www.thymeleaf.org">
+	<head> <title> Student ERP</title> </head>
+	<body>
+		<div class="header">
+	<h1 align="center"><u> United Insitute of Technology </u></h1>
+	</div>
+	</body>
+</html>

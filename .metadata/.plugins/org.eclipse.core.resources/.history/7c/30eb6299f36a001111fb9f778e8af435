@@ -1,0 +1,7 @@
+body{
+	background: lightgreen;
+}
+div{
+	width:500;
+	background: lightyellow;
+}
