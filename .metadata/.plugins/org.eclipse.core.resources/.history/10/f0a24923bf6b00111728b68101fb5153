@@ -1,0 +1,27 @@
+body
+{
+	background-color:aquamarine;
+	border: 3px solid black;
+	  margin: 0;
+	  min-height: 100vh;
+	  box-sizing: border-box;
+}
+table 
+{
+	background-color: white;
+	border: 3px solid black;
+	  margin: 0;
+	  min-height: 100vh;
+	  box-sizing: border-box;
+}
+.header
+{
+	font-family: impact;
+	color: maroon;
+	font-size: 20px;
+}
+.footer
+{
+	background-color: black;
+	color: white;
+}

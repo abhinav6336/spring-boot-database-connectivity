@@ -1,0 +1,22 @@
+<html>
+	<body>
+				<table>
+					<tr>
+						<td>
+							<div th:replace="~{common::header}"></div>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<div th:replace="~{common::menu}"> </div>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<div th:replace="~{common::footer}"></div>
+						</td>
+					</tr>
+						
+				</table>
+			</body>
+		</html>

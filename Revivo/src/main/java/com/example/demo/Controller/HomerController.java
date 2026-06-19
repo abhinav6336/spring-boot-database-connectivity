@@ -26,4 +26,5 @@ public class HomerController {
 		userrec.register(user);
 		showrecords();
 	}
+//	@GetMapping()
 }

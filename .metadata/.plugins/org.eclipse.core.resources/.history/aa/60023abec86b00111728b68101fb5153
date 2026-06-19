@@ -1,0 +1,83 @@
+<html>
+	<head><link rel="stylesheet" href="home2.css"></head>
+	<body>
+						<table width="1200px" align="center">
+							<tr>
+								<td class="header">
+									<div th:replace="~{common::header}"></div>
+								</td>
+							</tr>
+							<div>
+							<tr>
+								<td>
+									<div th:replace="~{common::menu}"> </div>
+								
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<img th:src="@{sample.webp}" alt="image"/>
+									<br/>
+							       <br/>
+								   <div th:if="${usertype}=='admin'">
+									<p style="color:green;"> Welcome admin</p>
+								</div>
+								<div th:unless="${usertype}=='admin'">
+									<p style="color:red;"> Welcome guest!!</p>
+								</div>
+							
+		<!-- Switch case statements -->
+		<div th:switch="${usertype}" >
+			<p th:case="admin" style="color:green"> Welcome <span th:text="${username}"></span></p>
+			<p th:case="guest" style="color:blue;"> Staff message</p>
+			<p th:case="*" style="color:red;">Unknown guest</p>
+		</div>
+		<table width="600px" border="2">
+							<tr>
+								<th colspan="4"><h3>Students Records</h3></th>
+							</tr>
+							<tr>
+								<th>Roll Number</th>
+								<th>Name</th>
+								<th>Course</th>
+								<th>Branch</th>
+														
+							</tr>
+							<tr th:each="row:${records}">
+								<td th:text="${row.rollno}"></td>
+								<td th:text="${row.name}"></td>
+								<td th:text="${row.course}"></td>
+								<td th:text="${row.branch}"></td>
+														
+							</tr>
+						</table>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																									<br/>
+																	
+								</td>
+							</tr>
+							</div>
+							<tr>
+								<td class="footer">						
+									<div th:replace="~{common::footer}"></div>
+								</td>
+							</tr>
+								
+						</table>
+					</body>
+				</html>

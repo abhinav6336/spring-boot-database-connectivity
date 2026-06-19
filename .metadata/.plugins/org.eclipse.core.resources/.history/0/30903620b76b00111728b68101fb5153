@@ -1,0 +1,11 @@
+<html>
+	<body>
+		<h1>About</h1>
+		<table>
+			<tr>
+				<td th:replace="~{common::header}">
+				</td>
+			</tr>
+		</table>
+	</body>
+</html>

@@ -1,0 +1,20 @@
+<html xmlns:th="http://thymeleaf.org">
+	<head><link rel="stylesheet" href="home2.css"></head>
+	<body>
+		<div th:fragment="header" align="center">
+		<h1>	United Institute of Technology </h1>
+		</div>
+		<div th:fragment="menu">
+			<hr/>
+			<a th:href="@{/home2}"> Home</a>
+			<a th:href="@{/contact}">Contact</a>
+			<a th:href="@{/about}">About</a>
+			<hr/>
+		</hrv>
+		<div th:fragment="footer">
+			<marquee behaviour="alternate" direction="right">
+				<h1> developed by abhinav </h1>
+				</marquee>
+		</div>
+	</body>
+</html>

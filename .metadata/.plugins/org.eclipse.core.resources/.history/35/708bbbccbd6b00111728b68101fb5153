@@ -1,0 +1,11 @@
+body{
+	background-color: lightblue;
+}
+table{
+	background-color:white;
+
+}
+header{
+	font-family:impace;
+	color: maroon;
+}

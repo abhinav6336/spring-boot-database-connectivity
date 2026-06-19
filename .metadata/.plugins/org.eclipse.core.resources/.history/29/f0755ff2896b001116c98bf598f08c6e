@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ADD</title>
+</head>
+<body>
+
+<div class="container">
+    <h1>Adding Two Numbers</h1>
+
+    <form id="addForm">
+        <label>Enter first number:</label>
+        <input type="text" id="first" name="first">
+        <br>
+
+        <label>Enter second number:</label>
+        <input type="text" id="second" name="second">
+        <br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2 id="result"></h2>
+</div>
+
+<script>
+document.getElementById("addForm").addEventListener("submit", function(event) {
+
+    event.preventDefault(); // stops page refresh
+
+    let first = document.getElementById("first").value;
+    let second = document.getElementById("second").value;
+
+    fetch(`/addmethod?first=${first}&second=${second}`)
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById("result").innerText =
+                "Result = " + data;
+        });
+});
+</script>
+
+</body>
+</html>

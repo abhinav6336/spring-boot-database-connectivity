@@ -1,0 +1,100 @@
+<html>
+<head>
+<style>
+body {
+    background-color: aquamarine;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main table */
+table.layout {
+    width: 1200px;
+    margin: auto;
+    background-color: white;
+    border: 3px solid black;
+    border-collapse: collapse;
+}
+
+/* Header */
+.header {
+    font-family: Impact;
+    font-weight: bold;
+    color: maroon;
+    font-size: 24px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Menu row spacing */
+.menu {
+    padding: 10px;
+}
+
+/* Content area */
+.content {
+    height: 500px;
+    padding: 20px;
+}
+
+/* Image container */
+.container {
+    display: flex;
+    justify-content: center; /* change to flex-end if you want right side */
+    align-items: center;
+    height: 100%;
+}
+
+/* Image styling */
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 0 15px gray;
+}
+
+/* Footer */
+.footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<table class="layout">
+
+    <tr>
+        <td class="header">
+            <div th:replace="~{common::header}"></div>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="menu">
+            <div th:replace="~{common::menu}"></div>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="content">
+            <div class="container">
+                <img th:src="@{sample.webp}" alt="image">
+            </div>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="footer">
+            <div th:replace="~{common::footer}"></div>
+        </td>
+    </tr>
+
+</table>
+
+</body>
+</html>

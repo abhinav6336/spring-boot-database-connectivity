@@ -1,0 +1,30 @@
+body
+{
+	background-color:aquamarine;
+	border: 3px solid black;
+}
+table 
+{
+	background-color: white;
+	border:3px solid black;
+}
+.header
+{
+	font-family: impact;
+	font-weight:bold;
+	color: maroon;
+	font-size: 20px;
+}
+.footer
+{
+	background-color: black;
+	color: white;
+}
+img{
+	object-fit: cover;
+	   border-radius: 50%;
+	   box-shadow: 0 0 10px gray;
+	   margin: auto;
+	   position: relative;
+	     left: 90px;
+}

@@ -1,0 +1,35 @@
+<html>
+	<body>
+						<table>
+							<tr>
+								<td>
+									<div th:replace="~{common::header}"></div>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<div th:replace="~{common::menu}"> </div>
+								
+								</td>
+							</tr>
+							<tr>
+								<td>
+									this is home page 	
+									Need to add home content
+								</td>
+							</tr>
+							<tr>
+								<td>
+									<br/>
+																	<br/>
+																	<br/>
+																	<br/>
+																	<br/>
+																	<br/>
+									<div th:replace="~{common::footer}"></div>
+								</td>
+							</tr>
+								
+						</table>
+					</body>
+				</html>

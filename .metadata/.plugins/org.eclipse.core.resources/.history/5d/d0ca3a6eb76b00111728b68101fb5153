@@ -1,0 +1,27 @@
+<html>
+	<body>
+		<h1>Contact</h1>
+		<html>
+			<body>
+				<h1>About</h1>
+				<table>
+					<tr>
+						<td th:replace="~{common::header}">
+						</td>
+					</tr>
+					<tr>
+						<td th:replace="~{common::menu}">
+							
+						</td>
+					</tr>
+					<tr>
+						<td th:replace="~{common::footer">
+							
+						</td>
+					</tr>
+						
+				</table>
+			</body>
+		</html>
+	</body>
+</html>

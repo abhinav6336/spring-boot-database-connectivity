@@ -1,0 +1,19 @@
+body
+{
+	background-color: lightblue;
+}
+table 
+{
+	background-color: white;
+}
+.header
+{
+	font-family: impact;
+	color: black;
+	font-size: 20px;
+}
+.footer
+{
+	background-color: black;
+	color: white;
+}

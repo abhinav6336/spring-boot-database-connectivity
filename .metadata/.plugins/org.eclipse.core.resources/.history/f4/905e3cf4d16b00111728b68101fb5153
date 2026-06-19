@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="home2.css">
+</head>
+<body>
+
+    <table class="layout">
+        <tr>
+            <td class="header">
+                <div th:replace="~{common::header}"></div>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <div th:replace="~{common::menu}"></div>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="content">
+                <div class="container">
+                    <img th:src="@{sample.webp}" alt="Profile Image">
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td class="footer">
+                <div th:replace="~{common::footer}"></div>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

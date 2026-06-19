@@ -1,0 +1,22 @@
+<html xmlnd:th="http://www.thymeleaf.org">
+	<brbody>
+		<center><h1>United Institute of Technology</h1></center>
+		<hr/>
+		Name : <span th:text="${Name}"></span><br/>
+		Address :  <span th:text="${Address}"></span><br/>
+		Qualification : <span th:text="${Qualification}"></span><br/><br/>
+		<hr/>
+		<div th:object="${student}">
+			Roll No : <span th:text="*{rollno}"></span><br/>
+			Name : <span th:text="*{name}"></span><br/>
+			Course : <span th:text="*{course}"></span></br>
+			Branch : <span th:text="*{branch}"></span>
+		</div>
+		<hr/>
+	 <h1 th:text="#{app.title}"></h1>
+	 <a th:href="@{/about}"> About </a><br/>
+	 <a th:href="@{/contact}"> Contact</a><br/>
+	 <a th:href="@{/add}">Back</a></br>
+		Name : <span th:text="#{app.title}"></span>  
+	</body>
+</html>
